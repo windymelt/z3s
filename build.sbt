@@ -18,7 +18,7 @@ lazy val root = project
       "com.monovore" %% "decline-effect" % "2.6.2",
       "software.amazon.awssdk" % "s3" % "2.57.13",
       "com.github.luben" % "zstd-jni" % "1.5.7-29",
-      "org.tukaani" % "xz" % "1.12",
+      "org.tukaani" % "xz" % "1.13",
       "org.apache.commons" % "commons-compress" % "1.28.0",
       "org.scalatest" %% "scalatest" % "3.2.20" % Test,
       "org.typelevel" %% "cats-effect-testing-scalatest" % "1.8.0" % Test,
