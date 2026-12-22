@@ -17,7 +17,7 @@ lazy val root = project
       "io.bullet" %% "borer-core" % "1.19.0",
       "com.monovore" %% "decline-effect" % "2.6.2",
       "software.amazon.awssdk" % "s3" % "2.57.13",
-      "com.github.luben" % "zstd-jni" % "1.5.7-29",
+      "com.github.luben" % "zstd-jni" % "1.6.0-3",
       "org.tukaani" % "xz" % "1.12",
       "org.apache.commons" % "commons-compress" % "1.28.0",
       "org.scalatest" %% "scalatest" % "3.2.20" % Test,
