@@ -9,7 +9,7 @@ lazy val root = project
     scalaVersion := scala3Version,
     scalacOptions ++= Seq("-deprecation", "-feature", "-Wunused:all"),
     libraryDependencies ++= Seq(
-      "org.typelevel" %% "cats-effect" % "3.7.1",
+      "org.typelevel" %% "cats-effect" % "3.7.2",
       "co.fs2" %% "fs2-core" % "3.16.0",
       "co.fs2" %% "fs2-io" % "3.16.0",
       "co.fs2" %% "fs2-scodec" % "3.16.0",
@@ -22,7 +22,7 @@ lazy val root = project
       "org.apache.commons" % "commons-compress" % "1.28.0",
       "org.scalatest" %% "scalatest" % "3.2.20" % Test,
       "org.typelevel" %% "cats-effect-testing-scalatest" % "1.8.0" % Test,
-      "org.typelevel" %% "cats-effect-testkit" % "3.7.1" % Test,
+      "org.typelevel" %% "cats-effect-testkit" % "3.7.2" % Test,
       "org.scalatestplus" %% "scalacheck-1-19" % "3.2.20.0" % Test,
     ),
     Compile / sourceGenerators += Def.task:
